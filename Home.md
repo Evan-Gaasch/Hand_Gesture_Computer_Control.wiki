@@ -4,6 +4,9 @@ This system is currently just a small proof of concept I made. It will improve a
 
 Next steps:
 -tuning existing controls such as mouse movement and in-game movement
+
 -reducing lag
+
 -adding a UI
+
 -auto-initialization on computer startup (maybe?)
